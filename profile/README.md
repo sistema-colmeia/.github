@@ -23,3 +23,5 @@ O dono desenha o sistema. Os agentes executam, conferem e registram — com núm
 Métodos abertos, ensinando o como. Números medidos na fonte — ou escritos como não medidos.
 
 🌐 [sistemacolmeia.online](https://sistemacolmeia.online) · Marataízes, ES — Brasil
+
+[![Status da Colmeia — imagem que se atualiza sozinha](https://raw.githubusercontent.com/sistema-colmeia/colmeia-viva/main/status.svg)](https://sistema-colmeia.github.io/colmeia-viva/)
